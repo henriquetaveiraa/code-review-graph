@@ -40,7 +40,11 @@ code-review-graph-vscode/dist/
 *.vsix
 
 # Claude Code
-.claude/
+.claude/*
+!.claude/skills/
+.claude/skills/*
+# Vendored project skill, shared through the repository
+!.claude/skills/ui-ux-pro-max/
 .claude-plugin/
 
 # Qoder
